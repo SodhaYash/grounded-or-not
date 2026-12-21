@@ -50,6 +50,13 @@ Add a small labeled evaluation set and calibrate thresholds, plus an optional NL
 
 The implementation was built with Codex after a reviewed and tightened plan.
 
+Process:
+
+- Asked Codex for a plan first, then tightened it: deterministic stdlib-only checks, explicit verdict thresholds, contradiction/off-topic examples, and required-fact checks kept simple.
+- Reviewed the first implementation, saw a supported claim wrongly marked contradicted, and had Codex rewrite the scoring and contradiction logic.
+- Caught two more issues during review: markdown headings leaking into evidence and weak stemming (`business`, `currencies`); had Codex fix both and add the unittest suite.
+- Re-ran every example and the test suite; the results below are the observed output.
+
 Verification run:
 
 - `python3 -m unittest discover -s tests -v` — 6 tests passed.
