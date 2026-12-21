@@ -1,0 +1,17 @@
+# Northstar Cloud Storage
+
+## Service
+Northstar Cloud stores files in encrypted cloud storage.
+The mobile service supports browser access.
+
+## Plans
+The Starter plan costs $8 per month and includes 100 GB of storage.
+The Team plan costs $24 per month and includes 1 TB of storage.
+
+## Sharing and billing
+Customers may share folders with up to 10 invited users.
+Customers must cancel at least 7 days before renewal to avoid the next charge.
+Northstar never refunds subscription fees after a billing period begins.
+
+## Support
+Support requires a response within 2 business days.
